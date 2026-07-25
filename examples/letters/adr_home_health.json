@@ -1,0 +1,14 @@
+{
+  "one_liner": "ADR on 3 home health episodes — the classic missing face-to-face note",
+  "synthetic": true,
+  "practice": "SYNTHETIC HOME HEALTH AGENCY (DEMO)",
+  "audit_type": "Additional Documentation Request (ADR)",
+  "auditor": "SYNTHETIC MEDICARE ADMINISTRATIVE CONTRACTOR (DEMO)",
+  "received_date": "2026-07-02",
+  "as_of": "2026-07-18",
+  "claims": [
+    {"claim_id": "CLM-HH-4471", "service_type": "home_health", "service_label": "Home health episode, 60 days", "billed_amount": 3184.55},
+    {"claim_id": "CLM-HH-4488", "service_type": "home_health", "service_label": "Home health episode, 60 days", "billed_amount": 2967.10},
+    {"claim_id": "CLM-HH-4502", "service_type": "home_health", "service_label": "Home health episode, 30 days", "billed_amount": 1622.40}
+  ]
+}

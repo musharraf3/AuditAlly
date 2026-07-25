@@ -1,0 +1,14 @@
+{
+  "one_liner": "TPE round 2 on power wheelchairs — 40 days already gone, 5 left",
+  "synthetic": true,
+  "practice": "SYNTHETIC DME SUPPLIER (DEMO)",
+  "audit_type": "Targeted Probe and Educate (TPE), round 2",
+  "auditor": "SYNTHETIC MEDICARE ADMINISTRATIVE CONTRACTOR (DEMO)",
+  "received_date": "2026-06-08",
+  "as_of": "2026-07-18",
+  "claims": [
+    {"claim_id": "CLM-DME-9012", "service_type": "dme_wheelchair", "service_label": "Group 2 power wheelchair", "billed_amount": 5210.00},
+    {"claim_id": "CLM-DME-9027", "service_type": "dme_wheelchair", "service_label": "Group 2 power wheelchair", "billed_amount": 5210.00},
+    {"claim_id": "CLM-DME-9033", "service_type": "dme_wheelchair", "service_label": "Group 2 power wheelchair with seat elevation", "billed_amount": 6480.00}
+  ]
+}

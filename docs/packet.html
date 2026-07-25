@@ -1,0 +1,109 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<title>AuditAlly — Additional Documentation Request (ADR)</title><style>
+:root{--ink:#1a202c;--sub:#5a6472;--line:#e2e8f0;--brand:#0b6b52;--brand-lt:#e7f4ef;
+--ok:#1a7f37;--ok-bg:#e8f5ec;--warn:#9a6700;--warn-bg:#fff8e5;--err:#b42318;--err-bg:#fdecea;
+--chip:#eef2f7}
+*{box-sizing:border-box;margin:0}
+body{font-family:'Segoe UI',system-ui,Arial,sans-serif;color:var(--ink);background:#f5f7fa;
+padding:26px;line-height:1.5}
+.wrap{max-width:900px;margin:0 auto}
+header{display:flex;align-items:baseline;gap:12px}
+header h1{font-size:24px;color:var(--brand)}
+header .tag{color:var(--sub);font-size:13px}
+.clockbar{display:flex;gap:12px;align-items:center;margin:12px 0 4px}
+.clock{font-family:Consolas,monospace;font-size:13px;padding:5px 12px;border-radius:999px;
+background:var(--chip);font-weight:700}
+.clock.warn{background:var(--warn-bg);color:var(--warn)}
+.clock.err{background:var(--err-bg);color:var(--err)}
+.grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px;margin:12px 0}
+.stat{background:#fff;border:1px solid var(--line);border-radius:10px;padding:12px 14px}
+.stat h3{font-size:10.5px;text-transform:uppercase;letter-spacing:.06em;color:var(--sub)}
+.stat .n{font-size:23px;font-weight:800;margin-top:3px}
+.stat.risk .n{color:var(--err)}
+.card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0;
+box-shadow:0 1px 2px rgba(16,24,40,.04)}
+.card h2{font-size:12.5px;text-transform:uppercase;letter-spacing:.06em;color:var(--sub);margin-bottom:9px}
+.badge{display:inline-block;font-size:10px;font-weight:700;letter-spacing:.04em;padding:2px 8px;
+border-radius:999px;text-transform:uppercase}
+.badge.code{background:#102a43;color:#fff}
+.badge.ok{background:var(--ok-bg);color:var(--ok)}
+.badge.err{background:var(--err-bg);color:var(--err)}
+.claim{border:1px solid var(--line);border-radius:9px;padding:11px 13px;margin:8px 0}
+.claim.gap{border-left:4px solid var(--err);background:#fffafa}
+.claim.ok{border-left:4px solid var(--ok)}
+.claim .head{display:flex;justify-content:space-between;gap:10px;align-items:baseline;flex-wrap:wrap}
+.claim .cid{font-family:Consolas,monospace;font-weight:700}
+.doc{font-size:12.5px;margin:3px 0 0 2px}
+.doc .k{font-family:Consolas,monospace}
+.doc.have{color:var(--ok)}
+.doc.need{color:var(--err);font-weight:600}
+.doc .why{color:var(--sub);font-weight:400}
+.risk{background:var(--warn-bg);border-left:3px solid var(--warn);border-radius:5px;
+padding:5px 9px;font-size:12px;margin-top:5px}
+pre.letter{background:#fdfdfb;border:1px solid var(--line);border-radius:9px;padding:14px 16px;
+font-family:Consolas,'Courier New',monospace;font-size:12px;white-space:pre-wrap;line-height:1.55}
+.notes li{margin:5px 0 5px 2px;font-size:13px}
+.hitl{background:var(--brand-lt);border:1.5px solid var(--brand);color:var(--brand);
+border-radius:10px;padding:11px 15px;font-weight:600;font-size:13px;margin:12px 0}
+footer{color:var(--sub);font-size:11.5px;margin-top:16px;border-top:1px solid var(--line);padding-top:10px}
+</style></head><body><div class="wrap">
+<header><h1>AuditAlly</h1><span class="tag">audit response packet · SYNTHETIC HOME HEALTH AGENCY (DEMO) ·
+Additional Documentation Request (ADR) from SYNTHETIC MEDICARE ADMINISTRATIVE CONTRACTOR (DEMO)</span></header>
+<div class="clockbar"><span class="clock ">received 2026-07-02 · due 2026-08-16 ·
+29 days remaining</span><span class="badge code">clock computed in code</span></div>
+
+<div class="grid">
+<div class="stat"><h3>Claims requested</h3><div class="n">3</div></div>
+<div class="stat"><h3>Ready to send</h3><div class="n">1 of 3</div></div>
+<div class="stat risk"><h3>Billed $ with gaps</h3><div class="n">$4,590</div></div>
+</div>
+
+<div class="hitl">Human in the loop by design: this packet is a draft. A person verifies every
+document against the record, resolves each gap, and signs. AuditAlly transmits nothing.</div>
+
+<div class="card"><h2>Claim-by-claim checklist <span class="badge code">computed in code — not by AI</span></h2>
+<div class="claim ok"><div class="head"><span><span class="cid">CLM-HH-4471</span> — Home health episode, 60 days</span><span>$3,184.55 <span class="badge ok">complete</span></span></div><div class="doc have">✓ <span class="k">physician_certification</span> <span class="why">— certifies homebound status and skilled need</span></div><div class="doc have">✓ <span class="k">face_to_face_note</span> <span class="why">— the encounter that supports the certification</span></div><div class="doc have">✓ <span class="k">plan_of_care_485</span> <span class="why">— signed plan of care covering the billed period</span></div><div class="doc have">✓ <span class="k">visit_notes</span> <span class="why">— the visits actually billed, each note signed and dated</span></div></div><div class="claim gap"><div class="head"><span><span class="cid">CLM-HH-4488</span> — Home health episode, 60 days</span><span>$2,967.10 <span class="badge err">1 missing</span></span></div><div class="doc have">✓ <span class="k">physician_certification</span> <span class="why">— certifies homebound status and skilled need</span></div><div class="doc have">✓ <span class="k">plan_of_care_485</span> <span class="why">— signed plan of care covering the billed period</span></div><div class="doc have">✓ <span class="k">visit_notes</span> <span class="why">— the visits actually billed, each note signed and dated</span></div><div class="doc need">✗ <span class="k">face_to_face_note</span> <span class="why">— the encounter that supports the certification</span></div></div><div class="claim gap"><div class="head"><span><span class="cid">CLM-HH-4502</span> — Home health episode, 30 days</span><span>$1,622.40 <span class="badge err">2 to fix before sending</span></span></div><div class="doc have">✓ <span class="k">physician_certification</span> <span class="why">— certifies homebound status and skilled need</span></div><div class="doc have">✓ <span class="k">face_to_face_note</span> <span class="why">— the encounter that supports the certification</span></div><div class="doc have">✓ <span class="k">plan_of_care_485</span> <span class="why">— signed plan of care covering the billed period</span></div><div class="doc have">✓ <span class="k">visit_notes</span> <span class="why">— the visits actually billed, each note signed and dated</span></div><div class="risk">⚠ physician_certification: present but UNSIGNED — reviewers treat unsigned notes as absent; get it signed and dated before submission</div><div class="risk">⚠ face_to_face_note: document date falls outside the billed period — attach an explanation or the correct-period record</div></div></div>
+
+<div class="card"><h2>What to do before you sign</h2><ol class="notes"><li>CLM-HH-4488: obtain &#x27;face_to_face_note&#x27; — the encounter that supports the certification. If it does not exist, do not create it; disclose the gap and let the reviewer rule.</li><li>CLM-HH-4502: physician_certification: present but UNSIGNED — reviewers treat unsigned notes as absent; get it signed and dated before submission</li><li>CLM-HH-4502: face_to_face_note: document date falls outside the billed period — attach an explanation or the correct-period record</li></ol></div>
+
+<div class="card"><h2>Draft cover letter <span class="badge code">template mode</span></h2>
+<pre class="letter">SYNTHETIC HOME HEALTH AGENCY (DEMO)
+
+RE: Response to Additional Documentation Request (ADR) — SYNTHETIC MEDICARE ADMINISTRATIVE CONTRACTOR (DEMO)
+Request received: 2026-07-02    Response due: 2026-08-16
+
+To the reviewer:
+
+Enclosed is our response to the above request, covering 3 claim(s). We are providing 11 document(s) from the patients&#x27; medical records, organized by claim and labeled with the claim identifier.
+
+Claims and enclosures:
+  CLM-HH-4471 — Home health episode, 60 days (billed $3,184.55)
+      enclosed: physician_certification
+      enclosed: face_to_face_note
+      enclosed: plan_of_care_485
+      enclosed: visit_notes
+  CLM-HH-4488 — Home health episode, 60 days (billed $2,967.10)
+      enclosed: physician_certification
+      enclosed: plan_of_care_485
+      enclosed: visit_notes
+      NOT ENCLOSED — reviewer to resolve: face_to_face_note
+  CLM-HH-4502 — Home health episode, 30 days (billed $1,622.40)
+      enclosed: physician_certification
+      enclosed: face_to_face_note
+      enclosed: plan_of_care_485
+      enclosed: visit_notes
+
+Please contact the undersigned with any questions about the enclosed records.
+
+Sincerely,
+
+_______________________________        ____________
+Authorized representative                Date
+
+DRAFT — FOR HUMAN REVIEW. Prepared by AuditAlly from the practice&#x27;s own records. Verify every statement against the source documents before signing. This tool submits nothing and gives no legal advice.</pre></div>
+
+<footer>Checklists are simplified plain-language summaries of commonly requested documentation,
+for demonstration only — not a compliance manual, not legal advice, and not a substitute for the
+contractor's own request letter. All patients, claims, and practices in this demo are synthetic.
+AuditAlly never creates clinical content and never submits anything.</footer>
+</div></body></html>

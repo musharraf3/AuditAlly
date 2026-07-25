@@ -1,0 +1,13 @@
+{
+  "one_liner": "Pre-payment review of skin substitutes — clean file, ready to send",
+  "synthetic": true,
+  "practice": "SYNTHETIC WOUND CARE CLINIC (DEMO)",
+  "audit_type": "Pre-payment medical review",
+  "auditor": "SYNTHETIC REVIEW CONTRACTOR (DEMO)",
+  "received_date": "2026-07-10",
+  "as_of": "2026-07-18",
+  "claims": [
+    {"claim_id": "CLM-SKN-2201", "service_type": "skin_substitute", "service_label": "Skin substitute application, diabetic foot ulcer", "billed_amount": 1875.00},
+    {"claim_id": "CLM-SKN-2209", "service_type": "skin_substitute", "service_label": "Skin substitute application, venous leg ulcer", "billed_amount": 1875.00}
+  ]
+}

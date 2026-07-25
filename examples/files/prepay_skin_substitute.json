@@ -1,0 +1,17 @@
+{
+  "_note": "What the clinic has on hand, per claim. Synthetic — this one is complete.",
+  "claims": {
+    "CLM-SKN-2201": {
+      "wound_measurements": {"signed": true},
+      "failed_conservative_care": {"signed": true},
+      "physician_order": {"signed": true},
+      "application_notes": {"signed": true}
+    },
+    "CLM-SKN-2209": {
+      "wound_measurements": {"signed": true},
+      "failed_conservative_care": {"signed": true},
+      "physician_order": {"signed": true},
+      "application_notes": {"signed": true}
+    }
+  }
+}

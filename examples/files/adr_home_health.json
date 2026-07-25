@@ -1,0 +1,22 @@
+{
+  "_note": "What the agency actually has on hand, per claim. Synthetic.",
+  "claims": {
+    "CLM-HH-4471": {
+      "physician_certification": {"signed": true},
+      "face_to_face_note": {"signed": true},
+      "plan_of_care_485": {"signed": true},
+      "visit_notes": {"signed": true}
+    },
+    "CLM-HH-4488": {
+      "physician_certification": {"signed": true},
+      "plan_of_care_485": {"signed": true},
+      "visit_notes": {"signed": true}
+    },
+    "CLM-HH-4502": {
+      "physician_certification": {"signed": false},
+      "face_to_face_note": {"signed": true, "date_outside_period": true},
+      "plan_of_care_485": {"signed": true},
+      "visit_notes": {"signed": true}
+    }
+  }
+}

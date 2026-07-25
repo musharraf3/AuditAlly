@@ -1,0 +1,21 @@
+{
+  "_note": "What the supplier has on hand, per claim. Synthetic.",
+  "claims": {
+    "CLM-DME-9012": {
+      "standard_written_order": {"signed": true},
+      "face_to_face_mobility_exam": {"signed": true},
+      "home_assessment": {"signed": true},
+      "proof_of_delivery": {"signed": true}
+    },
+    "CLM-DME-9027": {
+      "standard_written_order": {"signed": true},
+      "face_to_face_mobility_exam": {"signed": true},
+      "proof_of_delivery": {"signed": true}
+    },
+    "CLM-DME-9033": {
+      "standard_written_order": {"signed": true, "date_outside_period": true},
+      "face_to_face_mobility_exam": {"signed": true},
+      "home_assessment": {"signed": true}
+    }
+  }
+}
