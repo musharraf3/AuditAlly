@@ -61,7 +61,7 @@ def cmd_prep(args: argparse.Namespace) -> int:
     print("-" * 72)
     print(cover)
     print("-" * 72)
-    print("Nothing has been sent. A human reviews, corrects, signs, and submits.")
+    print("No packet has been submitted. A human reviews, corrects, signs, and submits.")
 
     if args.html:
         from .report import write_report
@@ -88,7 +88,7 @@ def main(argv: list[str] | None = None) -> int:
                    help="what the practice has on hand (defaults to examples/files/<same name>)")
     p.add_argument("--as-of", default=None, help="override today's date (ISO)")
     p.add_argument("--live", action="store_true",
-                   help="use the model to draft prose (needs ANTHROPIC_API_KEY)")
+                   help="send assessment facts to Anthropic for drafting; synthetic data only (needs ANTHROPIC_API_KEY)")
     p.add_argument("--html", default=None)
     p.set_defaults(func=cmd_prep)
     l = sub.add_parser("list", help="List bundled example audit letters")

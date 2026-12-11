@@ -11,7 +11,7 @@ In BOTH modes the rules are identical:
   * the model never sees or invents a date, an amount, or a document status;
     every fact in the letter comes from the deterministic assessment
   * every output is stamped DRAFT and carries a sign-off block
-  * nothing is transmitted anywhere — the tool writes files to your disk
+  * no packet is sent to an auditor; optional live mode sends assessment facts to Anthropic
 
 That last point matters more than any feature: this software does not
 submit anything to any auditor. It prepares a packet for a person to check,
@@ -144,8 +144,7 @@ def _post(payload: dict) -> dict:
         with urllib.request.urlopen(req, timeout=120) as resp:
             return json.loads(resp.read().decode("utf-8"))
     except urllib.error.HTTPError as e:
-        raise RuntimeError(f"API error {e.code}: "
-                           f"{e.read().decode('utf-8', 'replace')[:200]}") from e
+        raise RuntimeError(f"Anthropic API error (HTTP {e.code})") from None
 
 
 def draft(packet: PacketStatus, practice: str, live: bool = False) -> tuple[str, list[str], str]:

@@ -108,6 +108,8 @@ def assess(letter: dict, files: dict, as_of: str) -> PacketStatus:
         status = ClaimStatus(claim_id=claim["claim_id"], service_type=stype,
                              service_label=claim["service_label"],
                              billed_amount=claim["billed_amount"])
+        if stype not in CHECKLISTS:
+            status.risks.append("No checklist for this service type; review manually before submission")
         for doc_key, why in CHECKLISTS.get(stype, []):
             meta = have.get(doc_key)
             if meta is None:

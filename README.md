@@ -1,6 +1,6 @@
 # AuditAlly — a human-in-the-loop audit response assistant for providers
 
-**An audit letter arrives and a 45-day clock starts. AuditAlly reads the request, builds the documentation checklist for every claim, checks it against what the practice actually has, flags the gaps and the quiet killers (unsigned notes, out-of-period dates), and drafts the cover letter — for a human to verify, correct, and sign. It transmits nothing.**
+**An audit letter arrives and a 45-day clock starts. AuditAlly reads the request, builds the documentation checklist for every claim, checks it against what the practice actually has, flags the gaps and the quiet killers (unsigned notes, out-of-period dates), and drafts the cover letter — for a human to verify, correct, and sign. It does not submit the packet.**
 
 100% Python standard library · works with no API key · MIT
 
@@ -32,7 +32,7 @@ Four things happen, in this order:
 
 **Code checks the file.** Every claim gets its service-type checklist. Present, missing, and — the part people miss — *present but not credit-worthy*: an unsigned certification and a document dated outside the billed period are both flagged, and neither counts toward "ready." A claim with open risks is not ready to send, no matter how full the folder looks.
 
-**AI drafts the letter.** The cover letter and the reviewer notes are prose, and prose is what models are for. The model receives only the assessment produced by code — it never sees or invents a date, an amount, or a document status. Its instructions forbid asserting compliance, arguing the appeal, or ever suggesting that a missing document be created. `--live` uses the model; the default template mode produces the same structure deterministically, so the demo runs with no key and no cost.
+**AI drafts the letter.** The cover letter and the reviewer notes are prose, and prose is what models are for. The model receives only the assessment produced by code, which can include dates, claim identifiers, amounts, and document status. Its instructions forbid asserting compliance, arguing the appeal, or ever suggesting that a missing document be created. `--live` sends those assessment facts to Anthropic; use synthetic data only. The default template mode produces the same structure deterministically, so the demo runs with no key and no cost.
 
 **A human signs.** Every output is stamped `DRAFT — FOR HUMAN REVIEW` with a sign-off block. AuditAlly has no ability to submit anything anywhere. That is a design decision, not a missing feature: the person who signs an audit response is accepting responsibility for it, and software should not be able to do that on their behalf.
 
